@@ -29,7 +29,7 @@ depends=(
 )
 
 source=("https://github.com/wf-group/wfview/archive/refs/tags/v$pkgver.tar.gz")
-md5sums=('3835fd96974595a88771f6730de756ab')
+md5sums=('243576e5734313e116640db6a443994b')
 
 build() {
   cd "${pkgname}-${pkgver}"
