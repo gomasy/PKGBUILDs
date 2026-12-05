@@ -1,6 +1,6 @@
 pkgbase = silo-client
 	pkgdesc = Replacement for ls, cp, mkdir, diff and rsync commands for filesystems and object storage
-	pkgver = 2026.11.12
+	pkgver = 2026.12.06
 	pkgrel = 1
 	url = https://github.com/pgsty/mc
 	install = silo-client.install
@@ -13,7 +13,7 @@ pkgbase = silo-client
 	provides = minio-client
 	conflicts = minio-client
 	options = !lto
-	source = git+https://github.com/pgsty/mc.git#tag=RELEASE.2026-11-12T00-00-00Z
-	sha512sums = ba3e687a09938469bf9cc7a164110e93b5f3dcd0b61cb33c6a711073914f01ce6a8bbb8fc9671693a4b1383283089212f7b5fd17bde0ceb8b3f8fd8117f2d98d
+	source = git+https://github.com/pgsty/mc.git#tag=RELEASE.2026-12-06T00-00-00Z
+	sha512sums = adaba39554e3fa138ad380950521c66e13ac6f19f01dca0c9fd9837aaf592d617036e672108105f004113e2659141592998429ac4bb8897801a2bd686670381a
 
 pkgname = silo-client
