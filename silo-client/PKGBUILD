@@ -21,7 +21,7 @@ conflicts=('minio-client')
 options=(!lto)
 install=silo-client.install
 source=(git+https://github.com/pgsty/mc.git#tag=RELEASE.${_pkgver})
-sha512sums=('adaba39554e3fa138ad380950521c66e13ac6f19f01dca0c9fd9837aaf592d617036e672108105f004113e2659141592998429ac4bb8897801a2bd686670381a')
+sha512sums=('f8552d43d243e7721343a0ba208bea8d3fb1b22aabfb477973cb8d6e2bb8b840bb41c3bd743726caccd8a108e98b44231e62c12d07cf5b74c38ff13442544995')
 
 build() {
   cd mc
