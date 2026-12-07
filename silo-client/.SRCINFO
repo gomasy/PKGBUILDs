@@ -13,7 +13,7 @@ pkgbase = silo-client
 	provides = minio-client
 	conflicts = minio-client
 	options = !lto
-	source = git+https://github.com/pgsty/mc.git#tag=RELEASE.2026-12-07T00-00-00Z
-	sha512sums = f8552d43d243e7721343a0ba208bea8d3fb1b22aabfb477973cb8d6e2bb8b840bb41c3bd743726caccd8a108e98b44231e62c12d07cf5b74c38ff13442544995
+	source = git+https://github.com/pgsty/mc.git#tag=RELEASE.2026-12-07T07-00-00Z
+	sha512sums = 15104d56c87d63fe10f01dd6de6575010414157ec5893e0139deb81c8b0d8c57c762854fada12a50418527e8a40dd6047b4725c9ba99bdbd0770f2d2cf5e7e79
 
 pkgname = silo-client
