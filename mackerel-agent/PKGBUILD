@@ -14,7 +14,7 @@ conflicts=('mackerel-agent-git')
 makedepends=('go-pie')
 backup=('etc/mackerel-agent/mackerel-agent.conf')
 source=("https://github.com/mackerelio/${pkgname}/archive/v${pkgver}.tar.gz")
-sha256sums=('05259a134820d16755a091c3a6629f0f0ed14ed20b7f3a3918cccbe26c80d5d5')
+sha256sums=('94df80d9fbd31556b7fbad38204fa20c8d91c0dc0b980d8f6e0253d15e6a06a1')
 
 build() {
   cd "$srcdir/$pkgname-$pkgver"
