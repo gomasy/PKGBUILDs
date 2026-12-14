@@ -11,10 +11,10 @@ pkgbase = neovim
 	makedepends = git
 	makedepends = ninja
 	makedepends = unzip
+	depends = libghostty-vt
 	depends = libluv
 	depends = libutf8proc
 	depends = libuv
-	depends = libvterm>=0.3.3
 	depends = lua51-lpeg
 	depends = luajit
 	depends = msgpack-c
