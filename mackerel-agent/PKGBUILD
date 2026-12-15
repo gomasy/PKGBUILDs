@@ -3,7 +3,7 @@
 
 pkgname=mackerel-agent
 # renovate: datasource=github-tags depName=mackerelio/mackerel-agent
-pkgver=0.88.0
+pkgver=0.89.0
 pkgrel=1
 pkgdesc="A revolutionary new kind of application performance management"
 arch=('x86_64' 'aarch64')
@@ -14,7 +14,7 @@ conflicts=('mackerel-agent-git')
 makedepends=('go-pie')
 backup=('etc/mackerel-agent/mackerel-agent.conf')
 source=("https://github.com/mackerelio/${pkgname}/archive/v${pkgver}.tar.gz")
-sha256sums=('94df80d9fbd31556b7fbad38204fa20c8d91c0dc0b980d8f6e0253d15e6a06a1')
+sha256sums=('cc9c36f6e1cbd1be70427f8ac74c1deb7e293f140574db57a709773b63237ce6')
 
 build() {
   cd "$srcdir/$pkgname-$pkgver"
