@@ -19,6 +19,7 @@ jobs:
         package:
           - asterisk-lts-22
           - js8call-improved
+          - libghostty-vt
           - libreswan
           - mackerel-agent
           - nginx-mainline-mod-brotli

@@ -1,0 +1,45 @@
+# Maintainer: Gomasy <nyan@gomasy.jp>
+# Contributor: Caleb Maclennan <caleb@alerque.com>
+# Contributor: Peter Jung <ptr1337@archlinux.org>
+# Contributor: Antonio Rojas <arojas@archlinux.org>
+
+pkgname=libghostty-vt
+pkgver=1.1.0
+pkgrel=1
+pkgdesc='A C-compatible library for embedding a fast, feature-rich terminal emulator in any 3rd party project'
+arch=(aarch64)
+url='https://github.com/ghostty-org/ghostty'
+license=(MIT)
+depends=(
+  glibc
+  highway
+  simdutf
+)
+makedepends=(
+  zig
+)
+source=(
+  https://release.files.ghostty.org/$pkgname/$pkgver/$pkgname-$pkgver.tar.gz
+  https://release.files.ghostty.org/$pkgname/$pkgver/$pkgname-$pkgver-deps.tar.gz
+)
+sha256sums=('e6bc7f1299b57c74c61fbf8d8a05cc102974d0a848731dae568bb7a362eee570'
+            'a4165a3ad16193a0740eb77d1b1379d43cfd90f42d42a89bf74ce21794eb5ac8')
+
+build() {
+  cd $pkgname-$pkgver
+  DESTDIR=build zig build \
+    --summary all \
+    --prefix /usr \
+    --system ../$pkgname-$pkgver-deps \
+    -fsys=highway \
+    -fsys=simdutf \
+    -Doptimize=ReleaseFast \
+    -Dcpu=baseline \
+    -Dversion-string="$pkgver"
+}
+
+package() {
+  cd $pkgname-$pkgver
+  cp -r build/usr "$pkgdir"
+  install -Dm644 LICENSE -t "$pkgdir"/usr/share/licenses/$pkgname
+}
