@@ -1,0 +1,19 @@
+pkgbase = zig
+	pkgdesc = a general-purpose programming language and toolchain for maintaining robust, optimal, and reusable software
+	pkgver = 0.17.1
+	pkgrel = 1
+	url = https://ziglang.org/
+	arch = aarch64
+	license = MIT
+	makedepends = cmake
+	makedepends = llvm22
+	depends = clang22
+	depends = lld22
+	depends = llvm22-libs
+	options = !lto
+	source = https://ziglang.org/download/0.17.1/zig-0.17.1.tar.xz
+	source = skip-futex2-test.patch
+	sha256sums = 1e89bf06610b769a8c77676c6c8d54b093a0db60f4891f2f91014829012f0e24
+	sha256sums = eb30e0eb00e6ced4c99383f0658a0351f42882e303300ed1828d162d27171cd0
+
+pkgname = zig

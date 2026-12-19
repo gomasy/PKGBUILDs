@@ -33,6 +33,7 @@ jobs:
           - tqsl
           - wfview
           - wsjtx-improved
+          - zig
     steps:
       - uses: actions/checkout@v7
 
