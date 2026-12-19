@@ -16,7 +16,7 @@ depends=(
   simdutf
 )
 makedepends=(
-  zig
+  'zig>=0.17.0'
 )
 source=(
   https://release.files.ghostty.org/$pkgname/$pkgver/$pkgname-$pkgver.tar.gz

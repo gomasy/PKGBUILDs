@@ -5,7 +5,7 @@ pkgbase = libghostty-vt
 	url = https://github.com/ghostty-org/ghostty
 	arch = aarch64
 	license = MIT
-	makedepends = zig
+	makedepends = zig>=0.17.0
 	depends = glibc
 	depends = highway
 	depends = simdutf
