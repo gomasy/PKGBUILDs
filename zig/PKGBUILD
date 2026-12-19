@@ -27,6 +27,10 @@ prepare() {
 build() {
     cd "$pkgname-$pkgver"
 
+    # GCC 16 miscompiles zig2.c on aarch64 (zig2 segfaults while building stage3)
+    export CC=/usr/lib/llvm22/bin/clang
+    export CXX=/usr/lib/llvm22/bin/clang++
+
     local cmake_vars=(
         CMAKE_INSTALL_PREFIX=/usr
 
