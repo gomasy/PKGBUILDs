@@ -5,8 +5,8 @@ pkgname=readsb-protobuf
 pkgver=4.0.0.r36.g566804a
 
 # Weekly aircraft database export from https://github.com/Mictronics/aircraft-database
-_dbcommit=0f09652af88efd054c762f8190d56425b9fc6561
-_dbdate=20261220
+_dbcommit=a473eeefc0f5e68ee5c7e2e17ba705eccb53c5d3
+_dbdate=20261227
 
 # pkgrel follows the aircraft database snapshot date, so a database-only refresh
 # is still picked up as an upgrade. makepkg rewrites any line starting with
@@ -43,7 +43,7 @@ source=('git+https://github.com/Mictronics/readsb-protobuf.git'
 noextract=("indexedDB-${_dbdate}.zip")
 
 sha256sums=('SKIP'
-            'd7382ef0ac98cd9d165f379877b78690be83a769a03ee346a73a32b555f08e77'
+            '8555f48c5ff3281fab536620a646d78de601410039b71235c5d81921a364156d'
             '1b6721ee262fdc04f9009a793eca96b81127145b4314e21b3ad468c504c1c9d6'
             '3da99128f5a89aef6f9748f1e09f0120940f123e80c007e7d5ac2d0571740a05'
             'da7b799553bf6098573a9a03fce4baaf1ef20f668a7a4772d4c1bd62aaf08736'
