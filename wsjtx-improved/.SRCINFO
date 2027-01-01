@@ -1,7 +1,7 @@
 pkgbase = wsjtx-improved
 	pkgdesc = Software for Amateur Radio Weak-Signal Communication (JT9 and JT65) - WS Suite (formerly WSJT-X Improved) by DG2YCB
-	pkgver = 3.2.1
-	pkgrel = 261010
+	pkgver = 3.3.0
+	pkgrel = 270102
 	url = https://sourceforge.net/projects/wsjt-x-improved/
 	install = wsjtx-improved.install
 	arch = x86_64
@@ -24,11 +24,12 @@ pkgbase = wsjtx-improved
 	depends = qt5-tools
 	depends = qt5-websockets
 	depends = readline
+	optdepends = onnxruntime: DeepCW neural network CW decoder
 	provides = wsjtx
 	conflicts = wsjtx
 	options = !lto
-	source = https://downloads.sourceforge.net/project/wsjt-x-improved/WS_v3.2.1/Source%20code/ws-3.2.1_261010.tgz
-	md5sums = 66dc9d95948499c718bd71b0728dc236
-	sha1sums = 3f051461466995ab7d2c5ae509ea7c2bbbbe18a0
+	source = https://downloads.sourceforge.net/project/wsjt-x-improved/WS_v3.3.0/Source%20code/ws-3.3.0_270102.tgz
+	md5sums = 4278133c44d86504aa7616db2717cae1
+	sha1sums = 546165ba046184a183616df6ad44af599292d93b
 
 pkgname = wsjtx-improved
