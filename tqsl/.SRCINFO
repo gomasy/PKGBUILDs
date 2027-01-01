@@ -1,6 +1,6 @@
 pkgbase = tqsl
 	pkgdesc = ARRL LoTW Trusted QSL (TQSL) software
-	pkgver = 2.8.7
+	pkgver = 2.8.8
 	pkgrel = 1
 	url = https://www.arrl.org/tqsl-download
 	arch = x86_64
@@ -13,7 +13,7 @@ pkgbase = tqsl
 	depends = zlib
 	depends = curl
 	depends = wxwidgets-gtk3
-	source = https://www.arrl.org/tqsl/tqsl-2.8.7.tar.gz
-	sha512sums = ddd2e2dc6bc3e53eff670fd727f7a230ae2116993582080f000bca00ff5ac7de5677402ed971d24d84a9146e768fe2c0fffeae1bab96c73480c30232d88d11f5
+	source = https://www.arrl.org/tqsl/tqsl-2.8.8.tar.gz
+	sha512sums = 18e0ac87844f41d45d99f840855395d7ac0c9cd3782821bcdc0ec31d20699c73efae5ce9ff797065dc5e3004e758b103d056c5cfab5af422470ec332a0759281
 
 pkgname = tqsl

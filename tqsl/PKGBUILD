@@ -2,7 +2,7 @@
 # Contributor: Filipe Laíns <lains@riseup.net>
 
 pkgname=tqsl
-pkgver=2.8.7
+pkgver=2.8.8
 pkgrel=1
 pkgdesc='ARRL LoTW Trusted QSL (TQSL) software'
 url='https://www.arrl.org/tqsl-download'
@@ -11,7 +11,7 @@ license=('custom')
 depends=('openssl' 'sqlite' 'expat' 'zlib' 'curl' 'wxwidgets-gtk3')
 makedepends=('cmake')
 source=("https://www.arrl.org/tqsl/tqsl-$pkgver.tar.gz")
-sha512sums=('ddd2e2dc6bc3e53eff670fd727f7a230ae2116993582080f000bca00ff5ac7de5677402ed971d24d84a9146e768fe2c0fffeae1bab96c73480c30232d88d11f5')
+sha512sums=('18e0ac87844f41d45d99f840855395d7ac0c9cd3782821bcdc0ec31d20699c73efae5ce9ff797065dc5e3004e758b103d056c5cfab5af422470ec332a0759281')
 
 build() {
   cd $pkgname-$pkgver
